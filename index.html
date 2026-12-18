@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;P 500은 예측할 수 있을까? | 안태환, 조준상</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    max-width: 720px;
+    margin: 48px auto;
+    padding: 0 20px;
+    line-height: 1.7;
+    color: #1f2328;
+  }
+  h1 { font-size: 1.7rem; line-height: 1.35; margin-bottom: 0.4rem; }
+  .authors { color: #59636e; margin-top: 0; }
+  .main-link {
+    display: inline-block;
+    margin: 12px 0 4px;
+    padding: 10px 20px;
+    background: #0969da;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .main-link:hover { background: #0550ae; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; padding-bottom: 4px; border-bottom: 1px solid #d1d9e0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 6px 0; }
+  a { color: #0969da; }
+  .note { color: #59636e; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<h1>S&amp;P 500은 예측할 수 있을까? 76년 데이터로 본 수익률과 변동성</h1>
+<p class="authors">20232885 안태환, 20231494 조준상<br>AI and Data Analysis Practice 파이널 튜토리얼</p>
+
+<p>1950~2025년 S&amp;P 500 일별 데이터와 FRED의 VIX, 기준금리 데이터로 데이터 수집부터 정리, EDA, 가설 검정, 머신러닝까지 진행한 튜토리얼이다. 내일 지수가 오를지 내릴지와 앞으로 한 달 동안의 변동성을 각각 예측해 봤다.</p>
+
+<a class="main-link" href="sp500_tutorial.html">튜토리얼 읽기</a>
+
+<h2>노트북</h2>
+<ul>
+  <li><a href="https://github.com/TAEHWAN0712/TAEHWAN0712.github.io/blob/main/sp500_tutorial.ipynb">GitHub에서 노트북 보기</a> (코드와 실행 결과)</li>
+  <li><a href="sp500_tutorial.ipynb" download>sp500_tutorial.ipynb 내려받기</a></li>
+</ul>
+<p class="note">노트북과 data 폴더를 같은 위치에 두면 저장된 CSV를 읽기 때문에 인터넷 연결 없이 실행된다.</p>
+
+<h2>데이터</h2>
+<ul>
+  <li><a href="data/sp500_daily.csv" download>sp500_daily.csv</a>: S&amp;P 500(^GSPC) 일별 시가, 고가, 저가, 종가, 거래량. Yahoo Finance, 1950~2025년</li>
+  <li><a href="data/VIXCLS.csv" download>VIXCLS.csv</a>: VIX 일별 값. FRED, 1990년부터</li>
+  <li><a href="data/FEDFUNDS.csv" download>FEDFUNDS.csv</a>: 미국 기준금리(Federal Funds Effective Rate) 월별 값. FRED, 1954년 7월부터</li>
+  <li><a href="data/sp500_clean.csv" download>sp500_clean.csv</a>: 노트북 3.3절에서 만든 분석용 표(종가, 일간 수익률, 21일 변동성, VIX)</li>
+</ul>
+<p><a href="https://github.com/TAEHWAN0712/TAEHWAN0712.github.io/tree/main/data">GitHub에서 data 폴더 보기</a></p>
+</body>
+</html>
